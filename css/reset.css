@@ -1,0 +1,244 @@
+
+/* =========================================
+   PRODUZAÊ — NORMALIZAÇÃO GLOBAL
+   Arquivo: css/reset.css
+   ========================================= */
+
+/* 01. VARIÁVEIS GLOBAIS */
+
+:root {
+    color-scheme: light;
+
+    /* Cores principais */
+    --cor-azul: #1717E8;
+    --cor-amarelo: #ffae00;
+    --cor-verde: #42C96B;
+    --cor-preto: #171717;
+    --cor-branco: #FFFFFF;
+
+    /* Cores auxiliares */
+    --cor-cinza: #F3F3F3;
+    --cor-cinza-escuro: #666666;
+
+    /* Tipografia */
+    --fonte-principal: Arial, Helvetica, sans-serif;
+
+    /* Espaçamentos */
+    --espaco-1: 0.5rem;
+    --espaco-2: 1rem;
+    --espaco-3: 1.5rem;
+    --espaco-4: 2rem;
+    --espaco-5: 3rem;
+    --espaco-6: 4rem;
+
+    /* Dimensões */
+    --largura-conteudo: 1200px;
+    --largura-texto: 720px;
+
+    /* Bordas */
+    --raio-pequeno: 8px;
+    --raio-medio: 16px;
+    --raio-grande: 24px;
+
+    /* Transições */
+    --transicao-padrao: 0.3s ease;
+}
+
+
+/* 02. REINICIALIZAÇÃO */
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* 03. CONFIGURAÇÕES DO DOCUMENTO */
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+
+    font-family: var(--fonte-principal);
+    font-size: 16px;
+    line-height: 1.6;
+
+    color: var(--cor-preto);
+    background-color: var(--cor-branco);
+
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+
+/* 04. TIPOGRAFIA */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font: inherit;
+    font-weight: 700;
+    line-height: 1.15;
+}
+
+p {
+    overflow-wrap: break-word;
+}
+
+strong,
+b {
+    font-weight: 700;
+}
+
+em,
+i {
+    font-style: italic;
+}
+
+
+/* 05. LINKS */
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+
+/* 06. IMAGENS E ELEMENTOS DE MÍDIA */
+
+img,
+picture,
+video,
+canvas,
+svg {
+    display: block;
+    max-width: 100%;
+}
+
+img {
+    height: auto;
+}
+
+video {
+    width: 100%;
+}
+
+iframe {
+    max-width: 100%;
+    border: 0;
+}
+
+
+/* 07. BOTÕES E CAMPOS DE FORMULÁRIO */
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+button {
+    color: inherit;
+    cursor: pointer;
+}
+
+button,
+input,
+textarea,
+select {
+    border-radius: 0;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button:disabled,
+input:disabled {
+    cursor: not-allowed;
+}
+
+
+/* 08. LISTAS */
+
+ul,
+ol {
+    list-style: none;
+}
+
+
+/* 09. ELEMENTOS SEMÂNTICOS */
+
+address {
+    font-style: normal;
+}
+
+blockquote,
+q {
+    quotes: none;
+}
+
+
+/* 10. ACESSIBILIDADE */
+
+:focus-visible {
+    outline: 3px solid var(--cor-azul);
+    outline-offset: 4px;
+}
+
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 16px;
+    z-index: 9999;
+
+    padding: 12px 20px;
+
+    color: var(--cor-branco);
+    background-color: var(--cor-azul);
+
+    border-radius: var(--raio-pequeno);
+}
+
+.skip-link:focus {
+    top: 16px;
+}
+
+
+/* 11. MOVIMENTOS REDUZIDOS */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+
+/* 12. SELEÇÃO DE TEXTO */
+
+::selection {
+    color: var(--cor-branco);
+    background-color: var(--cor-azul);
+}

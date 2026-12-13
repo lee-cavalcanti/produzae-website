@@ -1,0 +1,431 @@
+
+/* ==========================================
+   PRODUZAÊ — RESPONSIVIDADE
+   Arquivo: css/responsive.css
+   ========================================== */
+
+
+/* 01. TELAS GRANDES
+   Monitores e computadores de alta resolução
+   ========================================== */
+
+@media (min-width: 1440px) {
+
+    .hero {
+        min-height: 720px;
+        padding: 90px;
+    }
+
+    .hero h1 {
+        font-size: 7rem;
+    }
+
+    .section {
+        padding-block: 130px;
+    }
+
+    .service-card {
+        min-height: 330px;
+        padding: 35px;
+    }
+
+    .project-image {
+        aspect-ratio: 5 / 4;
+    }
+}
+
+
+/* 02. NOTEBOOKS
+   Telas entre 1024px e 1280px
+   ========================================== */
+
+@media (min-width: 1024px) and (max-width: 1280px) {
+
+    .header {
+        padding-inline: 28px;
+    }
+
+    .navigation {
+        gap: 15px;
+    }
+
+    .navigation a {
+        font-size: 0.72rem;
+    }
+
+    .hero {
+        min-height: 590px;
+        padding: 55px;
+    }
+
+    .hero h1 {
+        font-size: clamp(4rem, 6vw, 5.5rem);
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .service-card {
+        min-height: 270px;
+    }
+}
+
+
+/* 03. TABLETS
+   Telas entre 701px e 1023px
+   ========================================== */
+
+@media (min-width: 701px) and (max-width: 1023px) {
+
+    .header {
+        min-height: 78px;
+        padding-inline: 24px;
+    }
+
+    .logo img {
+        width: 110px;
+    }
+
+    .navigation {
+        gap: 12px;
+    }
+
+    .navigation a {
+        font-size: 0.65rem;
+    }
+
+    .header-contact {
+        padding: 10px 14px;
+        font-size: 0.68rem;
+    }
+
+    .hero {
+        min-height: 570px;
+        padding: 45px;
+    }
+
+    .hero h1 {
+        font-size: clamp(3.8rem, 7vw, 5.2rem);
+    }
+
+    .hero-visual {
+        width: 32%;
+        opacity: 0.6;
+    }
+
+    .section {
+        padding-block: 85px;
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .about-content {
+        max-width: 100%;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .projects-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .project-card:last-child {
+        grid-column: 1 / -1;
+    }
+
+    .culture {
+        grid-template-columns: 1fr 0.8fr;
+        gap: 25px;
+    }
+
+    .culture h2 {
+        font-size: 3.8rem;
+    }
+
+    .culture-visual {
+        min-height: 300px;
+    }
+
+    .education-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}
+
+
+/* 04. CELULARES GRANDES
+   Telas entre 481px e 700px
+   ========================================== */
+
+@media (min-width: 481px) and (max-width: 700px) {
+
+    .hero {
+        min-height: 650px;
+        padding: 45px 32px;
+    }
+
+    .hero h1 {
+        max-width: 500px;
+        font-size: clamp(3.5rem, 10vw, 5rem);
+    }
+
+    .hero-visual {
+        height: 220px;
+    }
+
+    .about-content {
+        padding: 30px;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .service-card {
+        min-height: 290px;
+        padding: 22px;
+    }
+
+    .service-card h3 {
+        font-size: 1.2rem;
+    }
+
+    .projects-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .project-card:last-child {
+        grid-column: 1 / -1;
+    }
+
+    .culture-visual {
+        min-height: 300px;
+    }
+}
+
+
+/* 05. CELULARES PEQUENOS
+   Telas de até 480px
+   ========================================== */
+
+@media (max-width: 480px) {
+
+    body {
+        font-size: 15px;
+    }
+
+    .section {
+        width: calc(100% - 32px);
+        padding-block: 65px;
+    }
+
+    .section-heading {
+        margin-bottom: 30px;
+    }
+
+    .section-heading h2 {
+        font-size: clamp(2.4rem, 11vw, 3.5rem);
+    }
+
+    .hero {
+        min-height: 590px;
+        padding: 35px 23px;
+    }
+
+    .hero h1 {
+        font-size: clamp(2.8rem, 12vw, 4rem);
+    }
+
+    .hero p {
+        font-size: 0.9rem;
+    }
+
+    .hero .eyebrow {
+        font-size: 0.62rem;
+    }
+
+    .hero-visual {
+        height: 180px;
+    }
+
+    .hero-index {
+        font-size: 0.55rem;
+    }
+
+    .about-content {
+        padding: 23px;
+        border-radius: 22px;
+    }
+
+    .about-intro {
+        font-size: 1.5rem;
+    }
+
+    .services {
+        padding-inline: 16px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-card {
+        min-height: 220px;
+        padding: 24px;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card:last-child {
+        grid-column: auto;
+    }
+
+    .project-card {
+        border-radius: 23px;
+    }
+
+    .project-image {
+        aspect-ratio: 5 / 4;
+    }
+
+    .culture {
+        padding-inline: 23px;
+    }
+
+    .culture h2 {
+        font-size: clamp(2.8rem, 12vw, 4rem);
+    }
+
+    .culture-visual {
+        min-height: 230px;
+    }
+
+    .education-content {
+        gap: 25px;
+    }
+
+    .education-content > p {
+        font-size: 1.05rem;
+    }
+
+    .education-list > div {
+        gap: 10px;
+        padding: 15px;
+        font-size: 0.78rem;
+    }
+
+    .contact {
+        padding: 60px 20px;
+    }
+
+    .contact h2 {
+        font-size: clamp(2.5rem, 12vw, 3.8rem);
+    }
+
+    .contact p {
+        font-size: 0.9rem;
+    }
+
+    .footer-links {
+        gap: 18px;
+    }
+}
+
+
+/* 06. CELULARES MUITO PEQUENOS
+   Telas de até 360px
+   ========================================== */
+
+@media (max-width: 360px) {
+
+    .header {
+        padding-inline: 14px;
+    }
+
+    .hero {
+        min-height: 560px;
+        padding: 30px 19px;
+    }
+
+    .hero h1 {
+        font-size: 2.65rem;
+    }
+
+    .hero .button-primary {
+        width: 100%;
+        padding-inline: 10px;
+        font-size: 0.75rem;
+    }
+
+    .service-card {
+        min-height: 210px;
+    }
+
+    .education-list > div {
+        font-size: 0.72rem;
+    }
+
+    .contact h2 {
+        font-size: 2.4rem;
+    }
+}
+
+
+/* 07. ACESSIBILIDADE
+   Dispositivos sem interação por mouse
+   ========================================== */
+
+@media (hover: none) {
+
+    .service-card:hover,
+    .project-card:hover,
+    .header-contact:hover,
+    .button-primary:hover {
+        transform: none;
+    }
+}
+
+
+/* 08. IMPRESSÃO
+   ========================================== */
+
+@media print {
+
+    .header,
+    .menu-toggle,
+    .header-contact,
+    .button-primary,
+    .footer-links {
+        display: none !important;
+    }
+
+    body {
+        color: #000000;
+        background-color: #FFFFFF;
+    }
+
+    .section,
+    .hero,
+    .contact {
+        width: 100%;
+        margin: 0;
+        padding: 20px;
+        break-inside: avoid;
+    }
+
+    .hero,
+    .services,
+    .culture,
+    .contact {
+        color: #000000;
+        background: #FFFFFF;
+    }
+}
